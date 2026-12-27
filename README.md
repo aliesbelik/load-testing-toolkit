@@ -187,6 +187,7 @@ Feel free to follow and contribute to it instead of this collection, which remai
 * [__jmeter__](https://github.com/apache/jmeter) - A `Java` tool designed to load test functional behavior and measure performance of a variety of services, with a focus on web applications.
 * [__k6__](https://github.com/grafana/k6) - A modern load testing tool, using `Go` and `JavaScript`.
 * [__locust__](https://github.com/locustio/locust) - Scalable distributed load testing tool written in `Python`.
+* [__miniperf__](https://github.com/MaxoPerf/miniperf) - Deterministic AI tests for APIs, browsers and load, written in plain English and YAML.
 * [__multi-mechanize__](https://github.com/cgoldberg/multi-mechanize) - Performance and load testing framework written in `Python`.
 * [__mzbench__](https://github.com/mzbench/mzbench) - Expressive, scalable load testing tool, with multiple protocols support. `Erlang`
 * [__ngrinder__](https://github.com/naver/ngrinder) - Enterprise level performance testing solution based on [The Grinder](https://github.com/cossme/grinder). `Java`
